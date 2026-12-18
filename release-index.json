@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-18T18:38:28Z",
+  "releases": [
+    {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/PrintOnHemp/hemp-press-prepress-tools-downloads/releases/download/v0.4.2/Hemp-Press-Prepress-Tools-for-Mac-0.4.2.zip",
+          "digest": "sha256:8abd8b07cc325625610876c43e32596fdba55b7ad70812e3c3afd31517edcd83",
+          "name": "Hemp-Press-Prepress-Tools-for-Mac-0.4.2.zip",
+          "size": 4260869,
+          "state": "uploaded"
+        }
+      ],
+      "draft": false,
+      "html_url": "https://github.com/PrintOnHemp/hemp-press-prepress-tools-downloads/releases/tag/v0.4.2",
+      "prerelease": false,
+      "published_at": "2026-12-17T18:31:46Z",
+      "tag_name": "v0.4.2"
+    },
+    {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/PrintOnHemp/hemp-press-prepress-tools-downloads/releases/download/v0.4.1/Hemp-Press-Prepress-Tools-for-Mac-0.4.1.zip",
+          "digest": "sha256:efdcf5a71926c6d1816150e5bec3c3e6f78487482d39dd7352d23267793ffa8a",
+          "name": "Hemp-Press-Prepress-Tools-for-Mac-0.4.1.zip",
+          "size": 4255476,
+          "state": "uploaded"
+        }
+      ],
+      "draft": false,
+      "html_url": "https://github.com/PrintOnHemp/hemp-press-prepress-tools-downloads/releases/tag/v0.4.1",
+      "prerelease": false,
+      "published_at": "2026-12-17T17:13:48Z",
+      "tag_name": "v0.4.1"
+    },
+    {
+      "assets": [],
+      "draft": false,
+      "html_url": "https://github.com/PrintOnHemp/hemp-press-prepress-tools-downloads/releases/tag/v0.4.0",
+      "prerelease": false,
+      "published_at": "2026-12-17T16:41:26Z",
+      "tag_name": "v0.4.0"
+    }
+  ],
+  "repository": "PrintOnHemp/hemp-press-prepress-tools-downloads",
+  "schema_version": 1
+}
